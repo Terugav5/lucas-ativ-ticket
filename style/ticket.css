@@ -1,0 +1,112 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212; /* Preto suave */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    background-color: #1e1e1e; /* Cinza grafite */
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid #e60000; /* Detalhe em vermelho */
+}
+
+/* Tipografia */
+h2, h3 {
+    color: #e60000;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* Formulário */
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #ccc;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    background-color: #2a2a2a;
+    color: #fff;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #e60000;
+}
+
+/* Botão */
+button {
+    background-color: #e60000;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #ff1a1a;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Resultado do Ticket */
+#ticket-resultado {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed #444;
+    animation: fadeIn 0.5s ease-in;
+}
+
+#ticket-resultado p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+strong, mark {
+    color: #fff;
+    background: transparent;
+}
+
+#out-prazo {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* Animação simples */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
